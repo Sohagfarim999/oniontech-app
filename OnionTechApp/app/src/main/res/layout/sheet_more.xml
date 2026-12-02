@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <!-- হেডার কার্ড -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_header_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="18dp">
+
+            <ImageView
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_logo_tile"
+                android:contentDescription="@null"
+                android:padding="4dp"
+                android:src="@drawable/ic_logo" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_name"
+                    android:textColor="@android:color/white"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/tagline"
+                    android:textColor="#E6FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView style="@style/SheetSection" android:text="@string/section_explore" />
+
+        <TextView android:id="@+id/row_advisor" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_ai" android:text="@string/menu_advisor" />
+        <TextView android:id="@+id/row_blog" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_blog" android:text="@string/menu_blog" />
+        <TextView android:id="@+id/row_share" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_share" android:text="@string/share_app" />
+
+        <TextView style="@style/SheetSection" android:text="@string/section_support" />
+
+        <TextView android:id="@+id/row_call" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_call" android:text="@string/menu_call" />
+        <TextView android:id="@+id/row_whatsapp" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_chat" android:text="@string/menu_whatsapp" />
+        <TextView android:id="@+id/row_email" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_mail" android:text="@string/menu_email" />
+        <TextView android:id="@+id/row_contact" style="@style/SheetRow"
+            android:drawableStart="@drawable/ic_contact" android:text="@string/menu_contact" />
+
+        <!-- এডমিন (লুকানো থাকে, ভার্সনে ৫ বার ট্যাপ করলে দেখা যায়) -->
+        <TextView
+            android:id="@+id/row_admin"
+            style="@style/SheetRow"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_admin_row"
+            android:drawableStart="@drawable/ic_admin"
+            android:text="@string/menu_admin"
+            android:textColor="@color/brand_dark"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/version"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

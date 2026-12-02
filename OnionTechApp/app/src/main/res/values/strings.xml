@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Onion Tech</string>
+    <string name="tagline">অরিজিনাল প্রিমিয়াম গ্যাজেট</string>
+
+    <string name="nav_home">হোম</string>
+    <string name="nav_shop">শপ</string>
+    <string name="nav_cart">কার্ট</string>
+    <string name="nav_track">ট্র্যাক</string>
+    <string name="nav_more">আরও</string>
+
+    <string name="section_explore">এক্সপ্লোর</string>
+    <string name="section_support">সাপোর্ট</string>
+    <string name="menu_advisor">✨ AI পরামর্শ</string>
+    <string name="menu_blog">টেক ব্লগ</string>
+    <string name="menu_contact">যোগাযোগ পেজ</string>
+    <string name="menu_call">কল করুন — ০১৩০৪৭৬৪০৮৯</string>
+    <string name="menu_whatsapp">WhatsApp-এ মেসেজ</string>
+    <string name="menu_email">ইমেইল করুন</string>
+    <string name="menu_admin">এডমিন প্যানেল</string>
+    <string name="share_app">বন্ধুদের সাথে শেয়ার করুন</string>
+    <string name="share_text">Onion Tech — অরিজিনাল গ্যাজেট, ওয়ারেন্টি ও ক্যাশ অন ডেলিভারি সারা বাংলাদেশে।</string>
+    <string name="version_label">Onion Tech • ভার্সন %1$s</string>
+    <string name="admin_unlocked">এডমিন প্যানেল চালু হয়েছে</string>
+
+    <string name="offline_title">ইন্টারনেট সংযোগ নেই</string>
+    <string name="offline_message">আপনার ওয়াইফাই বা মোবাইল ডাটা চালু আছে কিনা দেখে আবার চেষ্টা করুন।</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="call_us">অর্ডার করতে কল করুন</string>
+    <string name="still_offline">এখনও ইন্টারনেট পাওয়া যাচ্ছে না</string>
+
+    <string name="press_again_exit">বের হতে আবার ব্যাক চাপুন</string>
+    <string name="no_app_found">এটা খোলার মতো কোনো অ্যাপ পাওয়া যায়নি</string>
+</resources>

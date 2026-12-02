@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ব্র্যান্ড রঙ: সাইটের রঙের সাথে মেলাতে শুধু এই ৩টা লাইন বদলান -->
+    <color name="brand">#7C3AED</color>
+    <color name="brand_dark">#5B21B6</color>
+    <color name="brand_light">#EDE9FE</color>
+
+    <color name="accent">#F59E0B</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+</resources>
