@@ -1,0 +1,55 @@
+name: Build Onion Tech App
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Build APK + AAB
+        run: gradle assembleRelease bundleRelease --no-daemon --stacktrace
+
+      - name: Collect files
+        run: |
+          mkdir -p out
+          cp app/build/outputs/apk/release/app-release.apk "out/OnionTech-v1.0.${{ github.run_number }}.apk"
+          cp app/build/outputs/bundle/release/app-release.aab "out/OnionTech-v1.0.${{ github.run_number }}.aab"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OnionTech-App-v1.0.${{ github.run_number }}
+          path: out/*
+
+      - name: Publish release (direct APK download link)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Onion Tech App v1.0.${{ github.run_number }}
+          body: |
+            📱 **APK** ফাইলটা ডাউনলোড করে ফোনে ইনস্টল করুন।
+            🏪 **AAB** ফাইলটা Google Play Store-এ আপলোডের জন্য।
+          files: out/*
